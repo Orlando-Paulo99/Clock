@@ -1,0 +1,41 @@
+body{
+    background-color: #000;
+    color: #fff;
+    font-family: "Stack Sans Headline", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+    
+
+}
+
+
+
+.horas{
+    width: 50%;
+    position: relative;
+    left: 26%;
+    padding: auto;
+    height: 450px; 
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#horas{
+    font-size: 80px;
+    position: relative;
+    left: 4%;
+
+}
+
+#data{
+    font-size: 30px;
+    position: relative;
+    left: 13%;
+    margin-top: -198px;
+}
+
+
+
